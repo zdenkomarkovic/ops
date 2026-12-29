@@ -9,81 +9,80 @@ import {
 import ContactForm from "./ContactForm";
 
 const Contact = () => {
+  const { email, phone, address, social } = content.contact;
+  const podaci = [
+    { Icon: FaEnvelope, naziv: "Email", vrednost: email, href: `mailto:${email}` },
+    { Icon: FaPhone, naziv: "Telefon", vrednost: phone, href: `tel:${phone}` },
+    { Icon: FaMapMarkerAlt, naziv: "Lokacija", vrednost: address },
+  ];
+
   return (
     <section
       id="contact"
       className="section-padding bg-gradient-to-b from-white to-secondary-50"
     >
-      <div className="container-custom max-w-6xl pt-16">
-        <h2 className="text-4xl md:text-5xl font-bold text-center text-gray-900 mb-6">
+      <div className="container-custom max-w-6xl px-4 pt-16">
+        <h1 className="text-4xl md:text-5xl font-bold text-gray-900 stil-title mb-6">
           {content.contact.title}
-        </h2>
+        </h1>
 
-        <p className="text-lg md:text-xl text-gray-700 text-center max-w-3xl mx-auto mb-12">
+        <p className="text-lg md:text-xl text-gray-700 max-w-3xl mb-12">
           {content.contact.description}
         </p>
 
-        {/* Contact Info Cards */}
-        <div className="grid md:grid-cols-3 gap-8 mb-8">
-          {/* Email */}
-          <div className="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl transition-shadow">
-            <FaEnvelope className="text-primary-500 mx-auto mb-4" size={40} />
-            <h3 className="text-lg font-bold text-gray-900 mb-2">Email</h3>
-            <a
-              href={`mailto:${content.contact.email}`}
-              className="text-primary-500 hover:text-primary-700 hover:underline break-all"
-            >
-              {content.contact.email}
-            </a>
+        <div className="grid lg:grid-cols-[2fr_3fr] gap-6 items-stretch">
+          {/* Kontakt podaci */}
+          <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-8 md:p-10 flex flex-col">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 stil-title mb-8">
+              Kontakt podaci
+            </h2>
+
+            <ul className="space-y-6 flex-1">
+              {podaci.map(({ Icon, naziv, vrednost, href }) => (
+                <li key={naziv} className="flex items-center gap-4">
+                  <span className="shrink-0 w-12 h-12 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center">
+                    <Icon size={20} />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-sm text-gray-500">{naziv}</p>
+                    {href ? (
+                      <a
+                        href={href}
+                        className="font-semibold text-gray-900 hover:text-primary-600 break-all"
+                      >
+                        {vrednost}
+                      </a>
+                    ) : (
+                      <p className="font-semibold text-gray-900">{vrednost}</p>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+
+            {/* Drustvene mreze */}
+            <div className="flex flex-wrap gap-3 mt-8 pt-8 border-t border-gray-100">
+              <a
+                href={social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-gradient-to-br from-purple-600 to-pink-500 text-white font-semibold px-5 py-3 rounded-xl hover:brightness-95"
+              >
+                <FaInstagram size={20} />
+                Instagram
+              </a>
+              <a
+                href={social.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-red-600 text-white font-semibold px-5 py-3 rounded-xl hover:brightness-95"
+              >
+                <FaYoutube size={20} />
+                YouTube
+              </a>
+            </div>
           </div>
 
-          {/* Phone */}
-          <div className="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl transition-shadow">
-            <FaPhone className="text-primary-500 mx-auto mb-4" size={40} />
-            <h3 className="text-lg font-bold text-gray-900 mb-2">Telefon</h3>
-            <a
-              href={`tel:${content.contact.phone}`}
-              className="text-primary-500 hover:text-primary-700 hover:underline"
-            >
-              {content.contact.phone}
-            </a>
-          </div>
-
-          {/* Address */}
-          <div className="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl transition-shadow">
-            <FaMapMarkerAlt
-              className="text-primary-500 mx-auto mb-4"
-              size={40}
-            />
-            <h3 className="text-lg font-bold text-gray-900 mb-2">Lokacija</h3>
-            <p className="text-gray-700">{content.contact.address}</p>
-          </div>
-        </div>
-
-        {/* Social Media */}
-        <div className="flex justify-center space-x-6 mb-12">
-          <a
-            href={content.contact.social.instagram}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center space-x-2 bg-gradient-to-br from-purple-600 to-pink-500 text-white px-6 py-3 rounded-lg shadow-lg hover:scale-105 transition-transform"
-          >
-            <FaInstagram size={24} />
-            <span className="font-semibold">Instagram</span>
-          </a>
-          <a
-            href={content.contact.social.youtube}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center space-x-2 bg-red-600 text-white px-6 py-3 rounded-lg shadow-lg hover:scale-105 transition-transform"
-          >
-            <FaYoutube size={24} />
-            <span className="font-semibold">YouTube</span>
-          </a>
-        </div>
-
-        {/* Contact Form */}
-        <div className="max-w-3xl mx-auto">
           <ContactForm />
         </div>
       </div>

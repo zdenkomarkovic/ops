@@ -23,13 +23,16 @@ section::before {
   pointer-events: none;
 }
 
+/* u "components" sloju, da bi max-w-* i px-* klase mogle da ga nadjacaju */
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-2;
+  }
+}
+
 @layer utilities {
   .section-padding {
     @apply py-16  md:px-8 lg:px-16;
-  }
-
-  .container-custom {
-    @apply max-w-7xl mx-auto px-2;
   }
 
   /* Floating bubbles animation */
@@ -87,15 +90,15 @@ section::before {
   }
 }
 
-/* Pocetna: stil naslova kao na stranici kongresa */
-.home h1,
-.home h2,
-.home h3,
-.home h4 {
+/* Stil naslova kao na stranici kongresa */
+.stil h1,
+.stil h2,
+.stil h3,
+.stil h4 {
   font-family: var(--font-playfair), serif;
 }
 
-.home .home-title::after {
+.stil .stil-title::after {
   content: "";
   display: block;
   width: 4rem;
@@ -104,6 +107,6 @@ section::before {
   @apply bg-primary-500;
 }
 
-.home .home-title-gold::after {
+.stil .stil-title-gold::after {
   @apply bg-secondary-500;
 }

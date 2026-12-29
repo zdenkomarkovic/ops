@@ -14,6 +14,7 @@ const Navigation = () => {
   const navItems = [
     { name: "Početna", href: "/" },
     { name: "O udruženju", href: "/o-nama" },
+    { name: "Za roditelje", href: "/za-roditelje" },
     { name: "Kursevi", href: "/kursevi" },
     { name: "Blog", href: "/blog" },
     { name: "Statut", href: "/statut" },
@@ -60,7 +61,7 @@ const Navigation = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center space-x-6">
+          <div className="hidden lg:flex items-center space-x-4 xl:space-x-6 whitespace-nowrap">
             {navItems.map((item) =>
               item.href.startsWith("#") ? (
                 <button

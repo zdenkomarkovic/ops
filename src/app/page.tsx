@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { DM_Sans, Playfair_Display } from "next/font/google";
 import Hero from "@/components/Hero";
+import GenesisPromo from "@/components/GenesisPromo";
+import ParentsPromo from "@/components/ParentsPromo";
 import MissionIntro from "@/components/MissionIntro";
 import ChildFirst from "@/components/ChildFirst";
 import Approach from "@/components/Approach";
@@ -11,12 +12,6 @@ import Gallery from "@/components/Gallery";
 import Education from "@/components/Education";
 import EdukacijeWrapper from "@/components/EdukacijeWrapper";
 import Testimonials from "@/components/Testimonials";
-
-const dmSans = DM_Sans({ subsets: ["latin", "latin-ext"] });
-const playfair = Playfair_Display({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-playfair",
-});
 
 export const metadata: Metadata = {
   title: "OPS – Od prvog pokreta do prvog skoka | Rani razvoj i edukacija",
@@ -49,8 +44,10 @@ export const revalidate = 60;
 
 export default function Home() {
   return (
-    <div className={`home ${dmSans.className} ${playfair.variable}`}>
+    <>
       <Hero />
+      <GenesisPromo />
+      <ParentsPromo />
       <MissionIntro />
       <ChildFirst />
 
@@ -63,6 +60,6 @@ export default function Home() {
       <MembershipForm />
       <EdukacijeWrapper />
       <Gallery />
-    </div>
+    </>
   );
 }

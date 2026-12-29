@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import About from "@/components/About";
 import AboutImages from "@/components/AboutImages";
 import Mission from "@/components/Mission";
-import Biography from "@/components/Biography";
+import Team from "@/components/Team";
 import HippocraticOath from "@/components/HippocraticOath";
 import EtickiKodeks from "@/components/EtickiKodeks";
 
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
 export default function ONamaPage() {
   return (
     <>
-      <About />;
+      <About />
       <Mission />
-      <Biography />
+      <Team />
       <HippocraticOath />
       <EtickiKodeks />
       <AboutImages />

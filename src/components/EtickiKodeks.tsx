@@ -3,8 +3,8 @@ import { FaFilePdf, FaExternalLinkAlt } from "react-icons/fa";
 const EtickiKodeks = () => {
   return (
     <section className="section-padding bg-white">
-      <div className="container-custom max-w-3xl">
-        <div className="bg-gradient-to-br from-primary-50 to-white border border-primary-100 rounded-2xl shadow-md p-8 md:p-10 flex flex-col sm:flex-row items-center gap-6">
+      <div className="container-custom max-w-6xl px-4">
+        <div className="bg-gradient-to-br from-primary-50 to-white border border-primary-100 rounded-2xl shadow-sm p-8 md:p-10 flex flex-col sm:flex-row items-center gap-6">
           {/* Icon */}
           <div className="flex-shrink-0 bg-primary-100 text-primary-700 rounded-2xl p-5">
             <FaFilePdf size={40} />

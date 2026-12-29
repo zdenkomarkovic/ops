@@ -253,12 +253,12 @@ export default function StatutPage() {
     <main className="pt-24 pb-16">
       <div className="container-custom px-4 max-w-4xl mx-auto">
         {/* Header */}
-        <div className="text-center mb-12">
+        <div className="mb-12">
           <p className="text-sm text-gray-500 uppercase tracking-widest mb-2">
             U skladu sa čl. 11. i 12. Zakona o udruženjima („Sl. glasnik RS",
             br. 51/09, 99/2011, 44/2018- dr. zakon)
           </p>
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 stil-title mb-4">
             STATUT
           </h1>
           <h2 className="text-xl md:text-2xl font-semibold text-primary-700">

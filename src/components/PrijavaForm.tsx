@@ -116,7 +116,7 @@ export default function PrijavaForm({ nazivKursa, termini }: Props) {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="bg-white rounded-2xl border border-gray-100 shadow-md p-6 md:p-8 space-y-5"
+      className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-8 space-y-5"
     >
       <h2 className="text-xl font-bold text-gray-900">Prijava za kurs</h2>
 

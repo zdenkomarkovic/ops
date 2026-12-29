@@ -109,7 +109,7 @@ export default async function KursPage({
 
         {/* Hero image */}
         {kurs.slika && (
-          <div className="rounded-2xl overflow-hidden mb-8 shadow-lg">
+          <div className="rounded-2xl overflow-hidden mb-8 shadow-sm">
             <img
               src={kurs.slika}
               alt={kurs.naziv}
@@ -121,7 +121,7 @@ export default async function KursPage({
         <div className="grid md:grid-cols-3 gap-8">
           {/* Main content */}
           <div className="md:col-span-2">
-            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 stil-title mb-4">
               {kurs.naziv}
             </h1>
 
@@ -144,7 +144,7 @@ export default async function KursPage({
             {/* Termini – full list in main content */}
             {kurs.termini && kurs.termini.length > 0 && (
               <div className="mt-8">
-                <h2 className="text-xl font-bold text-gray-900 mb-4">
+                <h2 className="text-xl font-bold text-gray-900 stil-title mb-4">
                   Termini
                 </h2>
                 <ul className="space-y-3">
@@ -178,7 +178,7 @@ export default async function KursPage({
 
           {/* Sidebar */}
           <aside className="md:col-span-1">
-            <div className="bg-white rounded-2xl shadow-md border border-gray-100 p-6 sticky top-28">
+            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 sticky top-28">
               {/* Price */}
               {kurs.cena ? (
                 <div className="text-center mb-6 pb-6 border-b border-gray-100">

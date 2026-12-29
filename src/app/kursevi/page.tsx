@@ -82,11 +82,12 @@ export default async function KurseviPage() {
 
   return (
     <main className="pt-24 pb-16">
-      <div className="container-custom px-4">
-        <div className="text-center mb-12">
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      <div className="container-custom max-w-6xl px-4">
+        <div className="mb-12">
+          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 stil-title mb-4">
             Kursevi i edukacije
-          </h1>        </div>
+          </h1>
+        </div>
 
         {kursevi.length === 0 ? (
           <div className="text-center py-20 text-gray-400">
@@ -99,7 +100,7 @@ export default async function KurseviPage() {
               <Link
                 key={kurs._id}
                 href={`/kursevi/${kurs.slug.current}`}
-                className="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col hover:-translate-y-1"
+                className="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden flex flex-col hover:-translate-y-1"
               >
                 {/* Cover image */}
                 {kurs.slika ? (

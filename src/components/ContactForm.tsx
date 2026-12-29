@@ -57,8 +57,8 @@ const ContactForm = () => {
   };
 
   return (
-    <div className="bg-white p-8 md:p-10 rounded-xl shadow-xl">
-      <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 text-center">
+    <div className="bg-white p-8 md:p-10 rounded-2xl border border-gray-100 shadow-sm">
+      <h3 className="text-2xl md:text-3xl font-bold text-gray-900 stil-title stil-title-gold mb-8">
         Pošaljite nam poruku
       </h3>
 
@@ -159,7 +159,7 @@ const ContactForm = () => {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="w-full bg-primary-500 hover:bg-primary-600 text-white font-semibold px-8 py-4 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+          className="w-full bg-primary-500 hover:bg-primary-600 text-white font-semibold px-8 py-4 rounded-xl transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {isSubmitting ? "Šalje se..." : "Pošalji poruku"}
         </button>

@@ -75,7 +75,7 @@ export default async function BlogPostPage({ params }: { params: { slug: string 
         </Link>
 
         {post.slika && (
-          <div className="rounded-2xl overflow-hidden mb-8 shadow-lg">
+          <div className="rounded-2xl overflow-hidden mb-8 shadow-sm">
             <img
               src={post.slika}
               alt={post.naslov}
@@ -99,7 +99,7 @@ export default async function BlogPostPage({ params }: { params: { slug: string 
           )}
         </div>
 
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-tight">
+        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 stil-title mb-6 leading-tight">
           {post.naslov}
         </h1>
 

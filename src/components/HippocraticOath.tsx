@@ -15,14 +15,14 @@ const lines = [
 const HippocraticOath = () => {
   return (
     <section className="section-padding bg-gradient-to-br from-primary-50 to-white">
-      <div className="container-custom max-w-3xl">
-        <div className="text-center mb-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
+      <div className="container-custom max-w-6xl px-4">
+        <div className="mb-8">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 stil-title">
             Hipokratova zakletva
           </h2>
         </div>
 
-        <div className="relative bg-white rounded-2xl shadow-lg overflow-hidden">
+        <div className="relative bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
           {/* Decorative top bar */}
           <div className="h-1.5 bg-gradient-to-r from-primary-400 via-primary-600 to-primary-400" />
 

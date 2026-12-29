@@ -62,10 +62,10 @@ export default async function BlogPage() {
 
   return (
     <main className="pt-24 pb-16">
-      <div className="container-custom px-4">
-        <div className="text-center mb-12">
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Blog</h1>
-          <p className="text-gray-500 text-lg max-w-2xl mx-auto">
+      <div className="container-custom max-w-6xl px-4">
+        <div className="mb-12">
+          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 stil-title mb-4">Blog</h1>
+          <p className="text-gray-500 text-lg max-w-2xl">
             Stručni tekstovi, saveti i iskustva iz oblasti ranog razvoja deteta.
           </p>
         </div>
@@ -81,7 +81,7 @@ export default async function BlogPage() {
               <Link
                 key={post._id}
                 href={`/blog/${post.slug.current}`}
-                className="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col hover:-translate-y-1"
+                className="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden flex flex-col hover:-translate-y-1"
               >
                 {post.slika ? (
                   <div className="relative h-52 overflow-hidden">
