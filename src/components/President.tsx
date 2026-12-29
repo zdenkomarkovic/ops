@@ -12,8 +12,8 @@ const President = () => {
 
   return (
     <section id="president" className="section-padding">
-      <div className="container-custom max-w-6xl">
-        <div className="bg-white rounded-lg shadow-xl overflow-hidden">
+      <div className="container-custom max-w-6xl px-4">
+        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
           {/* Header Section */}
           <div className="md:flex items-center p-4 md:p-12">
             {/* Photo */}
@@ -23,7 +23,7 @@ const President = () => {
                 alt="Jelena Despotović"
                 width={280}
                 height={280}
-                className="rounded-full object-cover mx-auto shadow-xl"
+                className="rounded-full object-cover mx-auto"
               />
             </div>
 
@@ -43,7 +43,7 @@ const President = () => {
 
           {/* Publications Section */}
           <div className="px-2 md:px-12 pb-8">
-            <div className="bg-white/70 p-4 md:p-6 rounded-lg shadow-md mb-6">
+            <div className="bg-white/70 p-4 md:p-6 rounded-2xl border border-gray-100 mb-6">
               <h4 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
                 Odabrani stručni radovi
               </h4>
@@ -64,7 +64,7 @@ const President = () => {
             {/* Biography Button */}
             <div className="text-center">
               <Link href="/o-nama#biography">
-                <button className="bg-secondary-500 hover:bg-secondary-500/80 text-white font-semibold px-8 py-4 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+                <button className="bg-secondary-500 hover:bg-secondary-500/80 text-white font-semibold px-8 py-4 rounded-xl transition-colors">
                   Pogledaj detaljnu biografiju
                 </button>
               </Link>

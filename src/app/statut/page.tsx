@@ -1,249 +1,249 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Статут - OPS Удружење",
+  title: "Statut - OPS Udruženje",
   description:
-    "Статут Удружења Od prvog pokreta do prvog skoka - pravni akt udruženja.",
+    "Statut Udruženja Od prvog pokreta do prvog skoka - pravni akt udruženja.",
 };
 
 const articles = [
   {
-    number: "Члан 1.",
-    title: "Област остваривања циљева",
-    content: `Удружење „Од првог покрета до првог скока" (у даљем тексту: Удружење) је невладино и непрофитно удружење, основано на неодређено време ради остваривања циљева у области континуиране едукације струковних физиотерапеута, струковних радних терапеута, дефектолога, струковних медицинских сестара и техничара, струковних бабица ради подизања квалитета знања и струке и ради подршке родитељима, установама и појединцима који раде са децом као и са одраслима у подручју раног развоја и на пољу физикалне медицине и рехабилитације. Удружење своје циљеве остварује кроз предавања и едукације, као и производе који за циљ имају промоцију и развој здравља.`,
+    number: "Član 1.",
+    title: "Oblast ostvarivanja ciljeva",
+    content: `Udruženje „Od prvog pokreta do prvog skoka" (u daljem tekstu: Udruženje) je nevladino i neprofitno udruženje, osnovano na neodređeno vreme radi ostvarivanja ciljeva u oblasti kontinuirane edukacije strukovnih fizioterapeuta, strukovnih radnih terapeuta, defektologa, strukovnih medicinskih sestara i tehničara, strukovnih babica radi podizanja kvaliteta znanja i struke i radi podrške roditeljima, ustanovama i pojedincima koji rade sa decom kao i sa odraslima u području ranog razvoja i na polju fizikalne medicine i rehabilitacije. Udruženje svoje ciljeve ostvaruje kroz predavanja i edukacije, kao i proizvode koji za cilj imaju promociju i razvoj zdravlja.`,
   },
   {
-    number: "Члан 2.",
-    title: "Циљеви удружења",
-    content: `Циљеви Удружења су: Промовисање значаја раног развоја, нарочито психомоторног развоја у првих 12м живота кроз континуирану едукацију и размену искустава. Унапређење знања и практичног усавршавања својих чланова из области раног развоја, психомоторног развоја, сензорног развоја, мобилизације, кинезитерапије, физикалне терапије, масаже и других облика интегративне медицине. Циљеви удружења ће се отваривати и кроз подршку родитељима или старатељима у смислу развијања интелигенције кроз едукације о психомоторном развоју у раном развоју. Циљеви удружења ће се остваривати и кроз радионице и вежбаонице са родитељима и децом које ће водити квалификовани чланови удружења који имају више од 5 година радног искуства и праксе у раном и психомоторном развоју.`,
+    number: "Član 2.",
+    title: "Ciljevi udruženja",
+    content: `Ciljevi Udruženja su: Promovisanje značaja ranog razvoja, naročito psihomotornog razvoja u prvih 12m života kroz kontinuiranu edukaciju i razmenu iskustava. Unapređenje znanja i praktičnog usavršavanja svojih članova iz oblasti ranog razvoja, psihomotornog razvoja, senzornog razvoja, mobilizacije, kineziterapije, fizikalne terapije, masaže i drugih oblika integrativne medicine. Ciljevi udruženja će se otvarivati i kroz podršku roditeljima ili starateljima u smislu razvijanja inteligencije kroz edukacije o psihomotornom razvoju u ranom razvoju. Ciljevi udruženja će se ostvarivati i kroz radionice i vežbaonice sa roditeljima i decom koje će voditi kvalifikovani članovi udruženja koji imaju više od 5 godina radnog iskustva i prakse u ranom i psihomotornom razvoju.`,
   },
   {
-    number: "Члан 3.",
-    title: "Делатности удружења",
+    number: "Član 3.",
+    title: "Delatnosti udruženja",
     content: null,
     items: [
-      "прикупља и обрађује научну и стручну литературу у области психомоторног развоја детета, развоја сензомоторике, раног развоја, физикалне медицине и рехабилитације;",
-      "организује, само или у заједници са другим организацијама, стручне скупове, саветовања, семинаре и друге облике едукације из ових области;",
-      "организује заједно са својим члановима едукативне радионице за терапеуте, родитеље, старатеље, здравствене раднике из области моторног развоја, сензомоторике, физикалне медицине и рехабилитације и интегративне медицине;",
-      "организује и спонзорише посебне догађаје као што су конференције, радионице, вежбаонице, учествовање на сајмовима, фестивалима, конгресима, симпозијумима, организује промотивна предавања и гостовања како би промовисала, побољшала и подржала едукацију и праксу у раду са бебама и децом;",
-      'промовише рад са бебама кроз емпатију и висок степен етике kako би се превазишао став да је \u201Eнормално да бебе плачу\u201C када се са њима вежба kako би се побољшао начин рада и резултати koji се добијају вежбама;',
-      "чланови друштва дужни су да рад са бебама ако плачу у континуитету третирају као неетичко и исто пријаве заступнику удружења;",
-      "удружење ће промовисати рад са бебама и родитељима или старатељима кроз емпатију dok ће рад терапеута koji раде уз континуирани плач беба сматрати неетичким и исто пријављивати комори медицинских сестара и здравствених техничара Србије у складу са законом;",
-      "на радионицама се терапеути, родитељи, старатељи, дефектолози, васпитачи, медицински радници упознају и обучавају филозофији, вештини и техникама рада где се плач беба не сматра као нормална појава, већ се такав рад сматра неетичким;",
-      "прикупља и својим члановима обезбеђује и чини доступним стручна истраживања, текстове, литературу из области психомоторног развоја, сензорног развоја, раног развоја, физикалне медицине и рехабилитације и осталих области из интегративне медицине;",
-      "објављује информације, књиге, текстове, чланке, брошуре и друге публикације о питањима koja се односе на психомоторни развој, физикалну терапију и кинезитерапију у складу са законом;",
-      "организује стручњаке за рад на едукацији из области психомоторног развоја, раног развоја, сензомоторног развоја, физикалне медицине и кинезитерапије;",
-      "промовише, шири и унапређује значај психомоторног развоја и подршке раном развоју а све у циљу и интересу побољшања здравља;",
-      "сарађује са универзитетима, школама, вртићима, стручним удружењима и другим организацијама у земљи и иностранству koje се баве психомоторним развојем и раним развојем и образовањем деце. У сарадњи са њима промовише значај правилног развоја кроз семинаре, вежбаонице и радионице ради обезбеђења и побољшања квалитета живота и здравља.",
-      "ради на унапређењу информисања шире јавности о циљевима Удружења;",
-      "врши маркетиншке и промотивне активности у складу са циљевима Удружења;",
-      "креира и спроводи акције, пројекте и програме у складу са циљевима Удружења;",
-      "организује просветне и здравствене раднике и друге стручњаке за рад на едукацији деце и омладине у областима свог деловања и за спровођење активности на реализацији програма из области свог деловања;",
-      "сарађује са универзитетима, школама, стручним удружењима и другим организацијама у земљи и иностранству koje се баве активностима из области деловања Удружења.",
+      "prikuplja i obrađuje naučnu i stručnu literaturu u oblasti psihomotornog razvoja deteta, razvoja senzomotorike, ranog razvoja, fizikalne medicine i rehabilitacije;",
+      "organizuje, samo ili u zajednici sa drugim organizacijama, stručne skupove, savetovanja, seminare i druge oblike edukacije iz ovih oblasti;",
+      "organizuje zajedno sa svojim članovima edukativne radionice za terapeute, roditelje, staratelje, zdravstvene radnike iz oblasti motornog razvoja, senzomotorike, fizikalne medicine i rehabilitacije i integrativne medicine;",
+      "organizuje i sponzoriše posebne događaje kao što su konferencije, radionice, vežbaonice, učestvovanje na sajmovima, festivalima, kongresima, simpozijumima, organizuje promotivna predavanja i gostovanja kako bi promovisala, poboljšala i podržala edukaciju i praksu u radu sa bebama i decom;",
+      'promoviše rad sa bebama kroz empatiju i visok stepen etike kako bi se prevazišao stav da je \u201Enormalno da bebe plaču\u201C kada se sa njima vežba kako bi se poboljšao način rada i rezultati koji se dobijaju vežbama;',
+      "članovi društva dužni su da rad sa bebama ako plaču u kontinuitetu tretiraju kao neetičko i isto prijave zastupniku udruženja;",
+      "udruženje će promovisati rad sa bebama i roditeljima ili starateljima kroz empatiju dok će rad terapeuta koji rade uz kontinuirani plač beba smatrati neetičkim i isto prijavljivati komori medicinskih sestara i zdravstvenih tehničara Srbije u skladu sa zakonom;",
+      "na radionicama se terapeuti, roditelji, staratelji, defektolozi, vaspitači, medicinski radnici upoznaju i obučavaju filozofiji, veštini i tehnikama rada gde se plač beba ne smatra kao normalna pojava, već se takav rad smatra neetičkim;",
+      "prikuplja i svojim članovima obezbeđuje i čini dostupnim stručna istraživanja, tekstove, literaturu iz oblasti psihomotornog razvoja, senzornog razvoja, ranog razvoja, fizikalne medicine i rehabilitacije i ostalih oblasti iz integrativne medicine;",
+      "objavljuje informacije, knjige, tekstove, članke, brošure i druge publikacije o pitanjima koja se odnose na psihomotorni razvoj, fizikalnu terapiju i kineziterapiju u skladu sa zakonom;",
+      "organizuje stručnjake za rad na edukaciji iz oblasti psihomotornog razvoja, ranog razvoja, senzomotornog razvoja, fizikalne medicine i kineziterapije;",
+      "promoviše, širi i unapređuje značaj psihomotornog razvoja i podrške ranom razvoju a sve u cilju i interesu poboljšanja zdravlja;",
+      "sarađuje sa univerzitetima, školama, vrtićima, stručnim udruženjima i drugim organizacijama u zemlji i inostranstvu koje se bave psihomotornim razvojem i ranim razvojem i obrazovanjem dece. U saradnji sa njima promoviše značaj pravilnog razvoja kroz seminare, vežbaonice i radionice radi obezbeđenja i poboljšanja kvaliteta života i zdravlja.",
+      "radi na unapređenju informisanja šire javnosti o ciljevima Udruženja;",
+      "vrši marketinške i promotivne aktivnosti u skladu sa ciljevima Udruženja;",
+      "kreira i sprovodi akcije, projekte i programe u skladu sa ciljevima Udruženja;",
+      "organizuje prosvetne i zdravstvene radnike i druge stručnjake za rad na edukaciji dece i omladine u oblastima svog delovanja i za sprovođenje aktivnosti na realizaciji programa iz oblasti svog delovanja;",
+      "sarađuje sa univerzitetima, školama, stručnim udruženjima i drugim organizacijama u zemlji i inostranstvu koje se bave aktivnostima iz oblasti delovanja Udruženja.",
     ],
-    intro: "Ради остваривања својих циљева Удружење нарочито:",
+    intro: "Radi ostvarivanja svojih ciljeva Udruženje naročito:",
   },
   {
-    number: "Члан 4.",
-    title: "Назив и седиште",
+    number: "Član 4.",
+    title: "Naziv i sedište",
     content: null,
     details: [
-      { label: "Назив Удружења:", value: '\u201EOd prvog pokreta do prvog skoka\u201C' },
+      { label: "Naziv Udruženja:", value: '\u201EOd prvog pokreta do prvog skoka\u201C' },
       {
-        label: "Назив на страном језику:",
+        label: "Naziv na stranom jeziku:",
         value: "from the first movement to the first jump",
       },
-      { label: "Скраћени назив:", value: "ОПС" },
+      { label: "Skraćeni naziv:", value: "OPS" },
       {
-        label: "Седиште:",
-        value: "Београд, Раде Кончара 49/3, Земун",
+        label: "Sedište:",
+        value: "Beograd, Rade Končara 49/3, Zemun",
       },
       {
-        label: "Територија деловања:",
-        value: "Република Србија",
+        label: "Teritorija delovanja:",
+        value: "Republika Srbija",
       },
     ],
   },
   {
-    number: "Члан 5.",
-    title: "Услови и начин учлањивања",
-    content: `Члан Удружења може бити свако лице koje има завршену струковну школу за физиотерапеута, радног терапеута, васпитача, бабице, дефектолошки факултет, медицински факултет, учитељски факултет, или дугогодишње искуство (више од 5 год.) у раду из области koje су наведене у статуту удружења.
+    number: "Član 5.",
+    title: "Uslovi i način učlanjivanja",
+    content: `Član Udruženja može biti svako lice koje ima završenu strukovnu školu za fizioterapeuta, radnog terapeuta, vaspitača, babice, defektološki fakultet, medicinski fakultet, učiteljski fakultet, ili dugogodišnje iskustvo (više od 5 god.) u radu iz oblasti koje su navedene u statutu udruženja.
 
-Чланство се стиче прихватањем циљева Удружења и Статута и потписивањем приступнице за учлањење.`,
+Članstvo se stiče prihvatanjem ciljeva Udruženja i Statuta i potpisivanjem pristupnice za učlanjenje.`,
   },
   {
-    number: "Члан 6.",
-    title: "Престанак чланства",
-    content: `Одлуку о пријему у чланство доноси Управни одбор и о томе без одлагања обавештава подносиоца пријаве.
+    number: "Član 6.",
+    title: "Prestanak članstva",
+    content: `Odluku o prijemu u članstvo donosi Upravni odbor i o tome bez odlaganja obaveštava podnosioca prijave.
 
-Члан може иступити из чланства давањем писане изјаве о иступању.
+Član može istupiti iz članstva davanjem pisane izjave o istupanju.
 
-Чланство у Удружењу може престати због дуже неактивности члана, непоштовања одредаба овог статута или нарушавања угледа Удружења.
+Članstvo u Udruženju može prestati zbog duže neaktivnosti člana, nepoštovanja odredaba ovog statuta ili narušavanja ugleda Udruženja.
 
-Чланство у Удружењу може престати ако је члан zbog неетичког понашања кажњен правосудном пресудом у области здравствене делатности и осталих делатности описаних у статуту удружења.
+Članstvo u Udruženju može prestati ako je član zbog neetičkog ponašanja kažnjen pravosudnom presudom u oblasti zdravstvene delatnosti i ostalih delatnosti opisanih u statutu udruženja.
 
-Одлуку о престанку чланства доноси Скупштина, на образложени предлог Управног одбора. Члану се мора омогућити да се изјасни о разлозима zbog kojих је поднет предлог за доношење одлуке о престанку његовог чланства у Удружењу.
+Odluku o prestanku članstva donosi Skupština, na obrazloženi predlog Upravnog odbora. Članu se mora omogućiti da se izjasni o razlozima zbog kojih je podnet predlog za donošenje odluke o prestanku njegovog članstva u Udruženju.
 
-Придружени члан удружења може бити свако лице старије од 18 година koje прихвата циљеве Удружења и статут Удружења и поднесе пријаву за учлањење Управном одбору Удружења. Придружени чланови могу да присуствују седницама ali немају право да гласају.`,
+Pridruženi član udruženja može biti svako lice starije od 18 godina koje prihvata ciljeve Udruženja i statut Udruženja i podnese prijavu za učlanjenje Upravnom odboru Udruženja. Pridruženi članovi mogu da prisustvuju sednicama ali nemaju pravo da glasaju.`,
   },
   {
-    number: "Члан 7.",
-    title: "Права, обавезе и одговорност чланства",
+    number: "Član 7.",
+    title: "Prava, obaveze i odgovornost članstva",
     content: null,
     subsections: [
       {
-        title: "Члан Удружења има право да:",
+        title: "Član Udruženja ima pravo da:",
         items: [
-          "равноправно са другим члановима учествује у остваривању циљева Удружења;",
-          "непосредно учествује у одлучивању на Скупштини, kao и преко органа Удружења;",
-          "бира и буде биран у органе Удружења;",
-          "буде благовремено и потпуно информисан о раду и активностима Удружења.",
+          "ravnopravno sa drugim članovima učestvuje u ostvarivanju ciljeva Udruženja;",
+          "neposredno učestvuje u odlučivanju na Skupštini, kao i preko organa Udruženja;",
+          "bira i bude biran u organe Udruženja;",
+          "bude blagovremeno i potpuno informisan o radu i aktivnostima Udruženja.",
         ],
       },
       {
-        title: "Члан је дужан да:",
+        title: "Član je dužan da:",
         items: [
-          "активно доприноси остваривању циљева Удружења;",
-          "учествује, у складу са интересовањем, у активностима Удружења;",
-          "плаћа чланарину;",
-          "обавља друге послове koje му повери Управни одбор;",
-          "поштује етички кодекс коморе медицинских сестара и здравствених техничара Србије.",
+          "aktivno doprinosi ostvarivanju ciljeva Udruženja;",
+          "učestvuje, u skladu sa interesovanjem, u aktivnostima Udruženja;",
+          "plaća članarinu;",
+          "obavlja druge poslove koje mu poveri Upravni odbor;",
+          "poštuje etički kodeks komore medicinskih sestara i zdravstvenih tehničara Srbije.",
         ],
       },
     ],
   },
   {
-    number: "Члан 8.",
-    title: "Унутрашња организација",
-    content: `Органи Удружења су Скупштина, Управни одбор и Надзорни одбор.
+    number: "Član 8.",
+    title: "Unutrašnja organizacija",
+    content: `Organi Udruženja su Skupština, Upravni odbor i Nadzorni odbor.
 
-Функцију заступника врши Председник Управног одбора.`,
+Funkciju zastupnika vrši Predsednik Upravnog odbora.`,
   },
   {
-    number: "Члан 9.",
-    title: "Скупштина",
-    content: `Скупштину Удружења чине сви његови чланови.
+    number: "Član 9.",
+    title: "Skupština",
+    content: `Skupštinu Udruženja čine svi njegovi članovi.
 
-Скупштина се редовно састаје jednom годишње. Ванредна седница Скупштине може се заказати на образложени предлог Управног одбора, kao и на иницијативу најмање jedne trećine чланова скупштине. Иницијатива се подноси Управном одбору у писаном облику и у njoj се морају навести питања čije se разматрање предлаже.
+Skupština se redovno sastaje jednom godišnje. Vanredna sednica Skupštine može se zakazati na obrazloženi predlog Upravnog odbora, kao i na inicijativu najmanje jedne trećine članova skupštine. Inicijativa se podnosi Upravnom odboru u pisanom obliku i u njoj se moraju navesti pitanja čije se razmatranje predlaže.
 
-Седницу скупштине сазива председник Управног одбора, писаним обавештењем о месту и времену одржавања скупштине и предлогу дневног реда. Седницом председава лице koje buде, јавним гласањем, izabrano на почетку седнице.`,
+Sednicu skupštine saziva predsednik Upravnog odbora, pisanim obaveštenjem o mestu i vremenu održavanja skupštine i predlogu dnevnog reda. Sednicom predsedava lice koje bude, javnim glasanjem, izabrano na početku sednice.`,
     items: [
-      "доноси план и програм рада;",
-      "усваја Статут, kao и izmene и допуне Статута;",
-      "усваја друге опште акте Удружења;",
-      "бира и разрешава чланове Управног одбора;",
-      "разматра и усваја, најмање jednom годишње, извештај Управног одбора;",
-      "разматра и усваја финансијски план и извештај;",
-      "одлучује о статусним променама и престанку рада удружења;",
-      "усваја етички кодекс Удружења, његове izmene и допуне;",
-      "одлучује о удруживању у савезе и друге асоцијације у земљи и иностранству.",
+      "donosi plan i program rada;",
+      "usvaja Statut, kao i izmene i dopune Statuta;",
+      "usvaja druge opšte akte Udruženja;",
+      "bira i razrešava članove Upravnog odbora;",
+      "razmatra i usvaja, najmanje jednom godišnje, izveštaj Upravnog odbora;",
+      "razmatra i usvaja finansijski plan i izveštaj;",
+      "odlučuje o statusnim promenama i prestanku rada udruženja;",
+      "usvaja etički kodeks Udruženja, njegove izmene i dopune;",
+      "odlučuje o udruživanju u saveze i druge asocijacije u zemlji i inostranstvu.",
     ],
-    intro: "Скупштина:",
+    intro: "Skupština:",
     closing:
-      "Скупштина пуноправно одлучује ако је присутна најмање jedna polovina чланова. Скупштина одлучује већином гласова присутних чланова. За одлуку о izmenama и допунама Статута, статусним променама и престанку рада Удружења неопходна је двотрећинска већина гласова присутних чланова.",
+      "Skupština punopravno odlučuje ako je prisutna najmanje jedna polovina članova. Skupština odlučuje većinom glasova prisutnih članova. Za odluku o izmenama i dopunama Statuta, statusnim promenama i prestanku rada Udruženja neophodna je dvotrećinska većina glasova prisutnih članova.",
   },
   {
-    number: "Члан 10.",
-    title: "Управни одбор – састав",
-    content: `Управни одбор је извршни орган Удружења, koji се стара о sprovođenju циљева Удружења koji су утврђени ovim Статутом.
+    number: "Član 10.",
+    title: "Upravni odbor – sastav",
+    content: `Upravni odbor je izvršni organ Udruženja, koji se stara o sprovođenju ciljeva Udruženja koji su utvrđeni ovim Statutom.
 
-Управни одбор има 3 члана, koje bira и opoziva Скупштина по предлогу Заступника. Мандат чланова Управног одбора траје 4 године и могу се поново бирати на исту функцију.
+Upravni odbor ima 3 člana, koje bira i opoziva Skupština po predlogu Zastupnika. Mandat članova Upravnog odbora traje 4 godine i mogu se ponovo birati na istu funkciju.
 
-Управни одбор из реда својих чланова бира Председника.`,
+Upravni odbor iz reda svojih članova bira Predsednika.`,
   },
   {
-    number: "Члан 11.",
-    title: "Заступник удружења",
-    content: `Председник Управног одбора је уједно и Заступник Удружења у правном промету и има права и дужности финансијског налогодавца. Мандат Заступника траје četiri године са mogućnošću поновног izbora.`,
+    number: "Član 11.",
+    title: "Zastupnik udruženja",
+    content: `Predsednik Upravnog odbora je ujedno i Zastupnik Udruženja u pravnom prometu i ima prava i dužnosti finansijskog nalogodavca. Mandat Zastupnika traje četiri godine sa mogućnošću ponovnog izbora.`,
     items: [
-      "представља и заступа Удружење Од prvog pokreta до prvog skoka,",
-      "сазива и води седнице Управног одбора Удружења Од prvog pokreta до prvog skoka,",
-      "подноси извештаје о раду Удружења Од prvog pokreta до prvog skoka,",
-      "сазива и води седнице Скупштине Удружења Од prvog pokreta до prvog skoka,",
-      "представља чланове Управног одбора и представља их на izbornoj sednici Скупштине Удружења Од prvog pokreta до prvog skoka,",
-      "одржава и podstиче односе са јавношћу кроз јавна гласила, електронске медије, информационе системе, ažuriranje sajta, друштвене мреже,",
-      "стара се о realizaciji циљева Удружења, kao и odluka donетих на Скупштини и sednicama Управног одбора и друго.",
+      "predstavlja i zastupa Udruženje Od prvog pokreta do prvog skoka,",
+      "saziva i vodi sednice Upravnog odbora Udruženja Od prvog pokreta do prvog skoka,",
+      "podnosi izveštaje o radu Udruženja Od prvog pokreta do prvog skoka,",
+      "saziva i vodi sednice Skupštine Udruženja Od prvog pokreta do prvog skoka,",
+      "predstavlja članove Upravnog odbora i predstavlja ih na izbornoj sednici Skupštine Udruženja Od prvog pokreta do prvog skoka,",
+      "održava i podstiče odnose sa javnošću kroz javna glasila, elektronske medije, informacione sisteme, ažuriranje sajta, društvene mreže,",
+      "stara se o realizaciji ciljeva Udruženja, kao i odluka donetih na Skupštini i sednicama Upravnog odbora i drugo.",
     ],
-    intro: "Заступник удружења:",
+    intro: "Zastupnik udruženja:",
   },
   {
-    number: "Члан 12.",
-    title: "Надлежности Управног одбора",
+    number: "Član 12.",
+    title: "Nadležnosti Upravnog odbora",
     content: null,
     items: [
-      "руководи радом Удружења između две sednice Скупштине и donosi odluke ради остваривања циљева Удружења;",
-      "организује редовно обављање делатности Удружења;",
-      "поверава посебне послове pojedinim члановима;",
-      "donoси финансијске одлуке;",
-      "одлучује о pokretanju postupka за izmene и допуне Статута, sopstvenom inicijativom ili на предлог најмање pet чланова Удружења и pripрема предлог izmena и допуна, koji podnoси Скупштини на usvojanje;",
-      "одлучује о pokretanju postupka за naknaду štete у случајевима iz člana 25. stav 2. Zakona о удружењима и, по potrebi, određuje posebnog zastupnika udruženja за taj postupak;",
-      "одлучује о другим питањима за koja nisu, zakonom ili ovim statutom, ovlašćeni drugi organi Udruženja.",
+      "rukovodi radom Udruženja između dve sednice Skupštine i donosi odluke radi ostvarivanja ciljeva Udruženja;",
+      "organizuje redovno obavljanje delatnosti Udruženja;",
+      "poverava posebne poslove pojedinim članovima;",
+      "donosi finansijske odluke;",
+      "odlučuje o pokretanju postupka za izmene i dopune Statuta, sopstvenom inicijativom ili na predlog najmanje pet članova Udruženja i priprema predlog izmena i dopuna, koji podnosi Skupštini na usvojanje;",
+      "odlučuje o pokretanju postupka za naknadu štete u slučajevima iz člana 25. stav 2. Zakona o udruženjima i, po potrebi, određuje posebnog zastupnika udruženja za taj postupak;",
+      "odlučuje o drugim pitanjima za koja nisu, zakonom ili ovim statutom, ovlašćeni drugi organi Udruženja.",
     ],
     closing:
-      "Управни одбор пуноважно одлучује ако је присутно најмање jedna polovina чланова, а odluke donoси većinom glasova svih чланова.",
+      "Upravni odbor punovažno odlučuje ako je prisutno najmanje jedna polovina članova, a odluke donosi većinom glasova svih članova.",
   },
   {
-    number: "Члан 13.",
-    title: "Надзорни одбор",
-    content: `Надзорни одбор контролише финансијско пословање Удружења и о уоченим неправилностима обавештава Управни одбор.
+    number: "Član 13.",
+    title: "Nadzorni odbor",
+    content: `Nadzorni odbor kontroliše finansijsko poslovanje Udruženja i o uočenim nepravilnostima obaveštava Upravni odbor.
 
-Надзорни одбор има 3 члана koje bira Скупштина и чији мандат траје 4 године и могу bити поново бирани.
+Nadzorni odbor ima 3 člana koje bira Skupština i čiji mandat traje 4 godine i mogu biti ponovo birani.
 
-Надзорни одбор подноси извештаје на свакој sednici Скупштине.`,
+Nadzorni odbor podnosi izveštaje na svakoj sednici Skupštine.`,
   },
   {
-    number: "Члан 14.",
-    title: "Стручна лица",
-    content: `Удружење може ангажовати стручна лица за обављање послова ради остваривања циљева Удружења, у складу са zakonom. Одлуку о ангажовању доноси Управни одбор.`,
+    number: "Član 14.",
+    title: "Stručna lica",
+    content: `Udruženje može angažovati stručna lica za obavljanje poslova radi ostvarivanja ciljeva Udruženja, u skladu sa zakonom. Odluku o angažovanju donosi Upravni odbor.`,
   },
   {
-    number: "Члан 15.",
-    title: "Остваривање јавности рада",
-    content: `Рад Удружења је јаван.
+    number: "Član 15.",
+    title: "Ostvarivanje javnosti rada",
+    content: `Rad Udruženja je javan.
 
-Управни одбор се стара о редовном обавештавању чланства и јавности о раду и активностима Удружења, непосредно или путем интерних публикација, односно путем саопштења за јавност, или на други примерени начин.
+Upravni odbor se stara o redovnom obaveštavanju članstva i javnosti o radu i aktivnostima Udruženja, neposredno ili putem internih publikacija, odnosno putem saopštenja za javnost, ili na drugi primereni način.
 
-Годишњи обрачуни и извештаји о активностима удружења подносе се члановима на седници скупштине удружења.`,
+Godišnji obračuni i izveštaji o aktivnostima udruženja podnose se članovima na sednici skupštine udruženja.`,
   },
   {
-    number: "Члан 16.",
-    title: "Сарадња",
-    content: `Ради остварења својих циљева Удружење успоставља kontakte и sarađuje са другим удружењима и организацијама у земљи и inostranstvu.
+    number: "Član 16.",
+    title: "Saradnja",
+    content: `Radi ostvarenja svojih ciljeva Udruženje uspostavlja kontakte i sarađuje sa drugim udruženjima i organizacijama u zemlji i inostranstvu.
 
-Удружење може приступити međunarodnim udruženjima koji имају iste или slične циљеве, о чему одлуку доноси Скупштина.`,
+Udruženje može pristupiti međunarodnim udruženjima koji imaju iste ili slične ciljeve, o čemu odluku donosi Skupština.`,
   },
   {
-    number: "Члан 17.",
-    title: "Начин стицања средстава",
-    content: `Удружење прибавља средства od članarine, dobrovoljnih priloga, donacija и poklona, finansijskih subvencija и на drugi zakonom dozvoljen način.
+    number: "Član 17.",
+    title: "Način sticanja sredstava",
+    content: `Udruženje pribavlja sredstva od članarine, dobrovoljnih priloga, donacija i poklona, finansijskih subvencija i na drugi zakonom dozvoljen način.
 
-Удружење може прибављати средства и od kotizacije за seminare и друге oblike obrazovanja iz oblasti psychomotornog razvoja, podrške roditeljima, fizikalne и kinezitera pije, kao и prodajom sekundarnih sirovina prikupljenih tokom realizacije seminara ili proizvoda nastalih u okviru edukativnih radionica.
+Udruženje može pribavljati sredstva i od kotizacije za seminare i druge oblike obrazovanja iz oblasti psychomotornog razvoja, podrške roditeljima, fizikalne i kinezitera pije, kao i prodajom sekundarnih sirovina prikupljenih tokom realizacije seminara ili proizvoda nastalih u okviru edukativnih radionica.
 
-Добит остварена на начин из става 1. ovog člana може се користити искључиво за остваривање циљева Удружења, укључујући и трошкове редовног рада Удружења и сопствено učešće у finansiranju određenih projekata.`,
+Dobit ostvarena na način iz stava 1. ovog člana može se koristiti isključivo za ostvarivanje ciljeva Udruženja, uključujući i troškove redovnog rada Udruženja i sopstveno učešće u finansiranju određenih projekata.`,
   },
   {
-    number: "Члан 18.",
-    title: "Престанак рада удружења",
-    content: `Удружење престаје са радом одлуком Скупштине, kada prestanu uslovi за остваривање циљева Удружења, kao и у другим случајевима predviđenim zakonom.`,
+    number: "Član 18.",
+    title: "Prestanak rada udruženja",
+    content: `Udruženje prestaje sa radom odlukom Skupštine, kada prestanu uslovi za ostvarivanje ciljeva Udruženja, kao i u drugim slučajevima predviđenim zakonom.`,
   },
   {
-    number: "Члан 19.",
-    title: "Поступање са имовином у случају престанка",
-    content: `У случају престанка рада, imovina Удружења пренеће се на domаће nedobitno правно лице koje је основано ради остваривања istih ili sličnih циљева, односно Скупштина ће одлуком о prestanku одредити koме се imovina prenosi у складу са Zakonom.`,
+    number: "Član 19.",
+    title: "Postupanje sa imovinom u slučaju prestanka",
+    content: `U slučaju prestanka rada, imovina Udruženja preneće se na domaće nedobitno pravno lice koje je osnovano radi ostvarivanja istih ili sličnih ciljeva, odnosno Skupština će odlukom o prestanku odrediti kome se imovina prenosi u skladu sa Zakonom.`,
   },
   {
-    number: "Члан 20.",
-    title: "Изглед и садржина печата",
-    content: `Удружење има печат округлог облика на кojем је у горњoj половини исписано: Удружење od prvog pokreta до prvog skoka, Beograd и у средини skraćenica Удружења „ОПС".`,
+    number: "Član 20.",
+    title: "Izgled i sadržina pečata",
+    content: `Udruženje ima pečat okruglog oblika na kojem je u gornjoj polovini ispisano: Udruženje od prvog pokreta do prvog skoka, Beograd i u sredini skraćenica Udruženja „OPS".`,
   },
   {
-    number: "Члан 21.",
-    title: "Примена закона",
-    content: `На sva pitanja koja nisu regulisana ovim statutom neposredno će se primenjivati odredbe Zakona o udruženjima.`,
+    number: "Član 21.",
+    title: "Primena zakona",
+    content: `Na sva pitanja koja nisu regulisana ovim statutom neposredno će se primenjivati odredbe Zakona o udruženjima.`,
   },
   {
-    number: "Члан 23.",
-    title: "Ступање на снагу",
+    number: "Član 23.",
+    title: "Stupanje na snagu",
     content: `Ovaj statut stupa na snagu od dana njegovog usvajanja na osnivačkoj skupštini Udruženja.`,
   },
 ];
@@ -255,14 +255,14 @@ export default function StatutPage() {
         {/* Header */}
         <div className="text-center mb-12">
           <p className="text-sm text-gray-500 uppercase tracking-widest mb-2">
-            У складу са чл. 11. и 12. Закона о удружењима („Сл. гласник РС",
-            бр. 51/09, 99/2011, 44/2018- др. закон)
+            U skladu sa čl. 11. i 12. Zakona o udruženjima („Sl. glasnik RS",
+            br. 51/09, 99/2011, 44/2018- dr. zakon)
           </p>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            СТАТУТ
+            STATUT
           </h1>
           <h2 className="text-xl md:text-2xl font-semibold text-primary-700">
-            УДРУЖЕЊА „Од првог покрета до првог скока"
+            UDRUŽENJA „Od prvog pokreta do prvog skoka"
           </h2>
         </div>
 
@@ -350,12 +350,12 @@ export default function StatutPage() {
         {/* Signature block */}
         <div className="mt-12 border-t border-gray-200 pt-8 text-center text-gray-700">
           <p className="font-semibold mb-6">
-            Председавајући оснивачке скупштине Удружења
+            Predsedavajući osnivačke skupštine Udruženja
             <br />
-            Од prvog pokreta до prvog skoka, Beograd, „ОПС"
+            Od prvog pokreta do prvog skoka, Beograd, „OPS"
           </p>
           <div className="inline-block border-t-2 border-gray-400 pt-2 px-8">
-            <p className="font-medium">Јелена Деспотовић</p>
+            <p className="font-medium">Jelena Despotović</p>
           </div>
         </div>
       </div>

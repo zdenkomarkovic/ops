@@ -97,13 +97,13 @@ const MembershipForm = () => {
 
   return (
     <section id="uclanjenje" className="section-padding bg-beige-100">
-      <div className="container-custom max-w-3xl">
+      <div className="container-custom max-w-6xl px-4">
         {/* Heading */}
-        <div className="text-center mb-10">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+        <div className="mb-10">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 home-title home-title-gold mb-6">
             Učlani se u udruženje
           </h2>
-          <p className="text-gray-600 text-lg leading-relaxed max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg leading-relaxed max-w-2xl">
             Pridruži se zajednici stručnjaka posvećenih ranom motornom razvoju
             dece. Popuni formu i naš tim će te kontaktirati sa svim detaljima o
             članstvu.
@@ -111,7 +111,7 @@ const MembershipForm = () => {
         </div>
 
         {/* Form card */}
-        <div className="bg-white rounded-xl shadow-xl p-8 md:p-10">
+        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-8 md:p-10">
           <form onSubmit={handleSubmit} noValidate className="space-y-6">
             {/* Ime i prezime */}
             <div>
@@ -240,7 +240,7 @@ const MembershipForm = () => {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-primary-500 hover:bg-primary-600 text-white font-semibold px-8 py-4 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+              className="w-full bg-primary-500 hover:bg-primary-600 text-white font-semibold px-8 py-4 rounded-xl transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isSubmitting ? "Šalje se..." : "Pošalji zahtev za članstvo"}
             </button>

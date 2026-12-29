@@ -160,13 +160,13 @@ export default function Edukacije({ sanityEdukacije = [] }: { sanityEdukacije?: 
 
   return (
     <section className="section-padding bg-gradient-to-br from-white to-primary-50">
-      <div className="container-custom">
+      <div className="container-custom max-w-6xl px-4">
         {/* Heading */}
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+        <div className="mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 home-title home-title-gold mb-5">
             Momenti sa naših edukacija
           </h2>
-          <p className="text-gray-500 text-lg max-w-xl mx-auto">
+          <p className="text-gray-500 text-lg max-w-xl">
             Pogledajte kako izgledaju naše edukacije, radionice i susreti sa
             stručnjacima.
           </p>
@@ -177,7 +177,7 @@ export default function Edukacije({ sanityEdukacije = [] }: { sanityEdukacije?: 
           {edukacije.map((edu) => (
             <div
               key={edu.date}
-              className="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+              className="group cursor-pointer bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1"
               onClick={() => setOpenCard(edu)}
             >
               <div className="relative aspect-video overflow-hidden">

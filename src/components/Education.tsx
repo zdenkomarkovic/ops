@@ -8,27 +8,27 @@ const Education = () => {
       id="education"
       className="section-padding bg-gradient-to-b from-secondary-50 to-white"
     >
-      <div className="container-custom max-w-5xl">
-        <h2 className="text-4xl md:text-5xl font-bold text-center text-primary-500 mb-6 md:mb-12">
+      <div className="container-custom max-w-6xl px-4">
+        <h2 className="text-4xl md:text-5xl font-bold text-primary-500 home-title home-title-gold mb-6 md:mb-12">
           {content.education.title}
         </h2>
 
         {/* Intro Paragraphs */}
-        <div className="max-w-4xl mx-auto mb-6 md:mb-12 space-y-3 md:space-y-6">
-          <p className="text-lg md:text-xl text-gray-700 leading-relaxed text-center">
+        <div className="mb-6 md:mb-12 space-y-3 md:space-y-6">
+          <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
             {content.education.intro1}
           </p>
-          <p className="text-lg md:text-xl text-gray-700 leading-relaxed text-center">
+          <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
             {content.education.intro2}
           </p>
         </div>
 
         {/* Practice Items */}
-        <div className="bg-white p-4 md:p-10 rounded-xl shadow-lg mb-6 md:mb-12">
-          <h3 className="text-2xl md:text-3xl font-bold text-primary-500 mb-4 md:mb-8 text-center">
+        <div className="bg-white p-4 md:p-10 rounded-2xl border border-gray-100 shadow-sm mb-6 md:mb-12">
+          <h3 className="text-2xl md:text-3xl font-bold text-primary-500 mb-4 md:mb-8">
             {content.education.practiceTitle}
           </h3>
-          <ul className="space-y-2 md:space-y-6 max-w-3xl mx-auto">
+          <ul className="space-y-2 md:space-y-6">
             {content.education.practiceItems.map((item, index) => (
               <li key={index} className="flex items-start">
                 <FaCheckCircle
@@ -44,7 +44,7 @@ const Education = () => {
         </div>
 
         {/* Image */}
-        <div className="rounded-xl overflow-hidden shadow-xl">
+        <div className="rounded-2xl overflow-hidden shadow-sm">
           <Image
             src="/images/5.webp"
             alt="Edukacija i razvoj"

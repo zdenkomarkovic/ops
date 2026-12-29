@@ -20,11 +20,10 @@ export async function POST(request: NextRequest) {
       radnaOblast,
       radnaOblastOstalo,
       placanje,
-      posaljiCV,
       saglasnost,
     } = body;
 
-    if (!ime || !email || !telefon || !jmbgLicenca || !zanimanje || !radnaOblast || !placanje || !posaljiCV || !saglasnost) {
+    if (!ime || !email || !telefon || !jmbgLicenca || !zanimanje || !radnaOblast || !placanje || !saglasnost) {
       return NextResponse.json(
         { error: "Molimo popunite sva obavezna polja." },
         { status: 400 }
@@ -56,7 +55,6 @@ export async function POST(request: NextRequest) {
         <tr><td style="padding:8px;font-weight:bold;background:#f1f5f9;">Zanimanje</td><td style="padding:8px;">${zanimanje}</td></tr>
         <tr><td style="padding:8px;font-weight:bold;background:#f1f5f9;">Radna oblast</td><td style="padding:8px;">${radnaOblastPrikaz}</td></tr>
         <tr><td style="padding:8px;font-weight:bold;background:#f1f5f9;">Način plaćanja</td><td style="padding:8px;">${placanje}</td></tr>
-        <tr><td style="padding:8px;font-weight:bold;background:#f1f5f9;">Slanje CV-a</td><td style="padding:8px;">${posaljiCV}</td></tr>
         <tr><td style="padding:8px;font-weight:bold;background:#f1f5f9;">Saglasnost</td><td style="padding:8px;">${saglasnost}</td></tr>
       </table>
     `;

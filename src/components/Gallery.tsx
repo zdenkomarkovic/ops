@@ -8,12 +8,12 @@ const images = [
 const Gallery = () => {
   return (
     <section id="gallery" className="section-padding ">
-      <div className="container-custom">
+      <div className="container-custom max-w-6xl px-4">
         <div className="grid md:grid-cols-2 gap-8  mx-auto">
           {images.map((image, index) => (
             <div
               key={index}
-              className="rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-shadow duration-300"
+              className="rounded-2xl overflow-hidden shadow-sm"
             >
               <Image
                 src={image.src}

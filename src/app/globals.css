@@ -86,3 +86,24 @@ section::before {
     }
   }
 }
+
+/* Pocetna: stil naslova kao na stranici kongresa */
+.home h1,
+.home h2,
+.home h3,
+.home h4 {
+  font-family: var(--font-playfair), serif;
+}
+
+.home .home-title::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 4px;
+  margin-top: 1rem;
+  @apply bg-primary-500;
+}
+
+.home .home-title-gold::after {
+  @apply bg-secondary-500;
+}

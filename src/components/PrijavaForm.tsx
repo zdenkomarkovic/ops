@@ -44,7 +44,6 @@ const initialForm = {
   radnaOblast: "",
   radnaOblastOstalo: "",
   placanje: "",
-  posaljiCV: "",
   saglasnost: "",
 };
 
@@ -73,7 +72,6 @@ export default function PrijavaForm({ nazivKursa, termini }: Props) {
     if (form.radnaOblast === "Ostalo" && !form.radnaOblastOstalo.trim())
       e.radnaOblastOstalo = "Unesite opis.";
     if (!form.placanje) e.placanje = "Izaberite način plaćanja.";
-    if (!form.posaljiCV) e.posaljiCV = "Izaberite opciju.";
     if (!form.saglasnost) e.saglasnost = "Obavezno je dati saglasnost.";
     return e;
   };
@@ -250,23 +248,13 @@ export default function PrijavaForm({ nazivKursa, termini }: Props) {
           className={selectCls(!!errors.placanje)}
         >
           <option value="">— Izaberite —</option>
+          <option value="Rana prijava (plaćanje u celosti)">
+            Rana prijava (plaćanje u celosti)
+          </option>
           <option value="U celosti (15% popust)">
             U celosti (15% popust)
           </option>
           <option value="Na rate">Na rate</option>
-        </select>
-      </Field>
-
-      {/* CV */}
-      <Field label="Želim da mi pošalješ svoj CV" error={errors.posaljiCV} required>
-        <select
-          value={form.posaljiCV}
-          onChange={(e) => set("posaljiCV", e.target.value)}
-          className={selectCls(!!errors.posaljiCV)}
-        >
-          <option value="">— Izaberite —</option>
-          <option value="Da">Da</option>
-          <option value="Ne">Ne</option>
         </select>
       </Field>
 

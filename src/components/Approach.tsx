@@ -6,20 +6,20 @@ import { FaCheckCircle } from "react-icons/fa";
 const Approach = () => {
   return (
     <section id="approach" className="section-padding">
-      <div className="container-custom">
-        <h2 className="text-4xl md:text-5xl font-bold text-center text-secondary-500 mb-6 md:mb-12">
+      <div className="container-custom max-w-6xl px-4">
+        <h2 className="text-4xl md:text-5xl font-bold text-secondary-500 home-title mb-6 md:mb-12">
           {content.approach.title}
         </h2>
 
         {/* Intro */}
-        <div className="max-w-5xl mx-auto mb-6 md:mb-12">
-          <p className="text-lg md:text-xl text-gray-700 leading-relaxed text-center">
+        <div className="mb-6 md:mb-12">
+          <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
             {content.approach.intro}
           </p>
         </div>
 
         {/* Approach Section */}
-        <div className="bg-white p-4 md:p-10 rounded-lg shadow-lg max-w-5xl mx-auto mb-6 md:mb-12">
+        <div className="bg-white p-4 md:p-10 rounded-2xl border border-gray-100 shadow-sm mb-6 md:mb-12">
           <h3 className="text-2xl md:text-3xl font-bold text-secondary-500 mb-4 md:mb-6">
             {content.approach.approachTitle}
           </h3>
@@ -39,7 +39,7 @@ const Approach = () => {
         </div>
 
         {/* Practice Section */}
-        <div className="bg-white p-4 md:p-10 rounded-lg shadow-lg max-w-5xl mx-auto mb-12">
+        <div className="bg-white p-4 md:p-10 rounded-2xl border border-gray-100 shadow-sm mb-12">
           <h3 className="text-2xl md:text-3xl font-bold text-secondary-500 mb-4">
             {content.approach.practiceTitle}
           </h3>
@@ -62,7 +62,7 @@ const Approach = () => {
         </div>
 
         {/* Image */}
-        <div className="max-w-5xl mx-auto rounded-xl overflow-hidden shadow-xl">
+        <div className="rounded-2xl overflow-hidden shadow-sm">
           <Image
             src="/images/2.webp"
             alt="Terapijski pristup"
@@ -72,9 +72,9 @@ const Approach = () => {
           />
         </div>
 
-        <div className="text-center mt-10">
+        <div className="mt-10">
           <Link href="/kontakt">
-            <button className="bg-secondary-500 hover:bg-secondary-500/80 text-white font-semibold px-8 py-4 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+            <button className="bg-secondary-500 hover:bg-secondary-500/80 text-white font-semibold px-8 py-4 rounded-xl transition-colors">
               Roditelji imate pitanje? Pišite nam
             </button>
           </Link>

@@ -60,7 +60,7 @@ const Navigation = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-6">
+          <div className="hidden lg:flex items-center space-x-6">
             {navItems.map((item) =>
               item.href.startsWith("#") ? (
                 <button
@@ -80,6 +80,12 @@ const Navigation = () => {
                 </Link>
               )
             )}
+            <Link
+              href="/kongres-genesis-2027"
+              className="bg-secondary-500 hover:brightness-95 text-gray-900 font-semibold px-4 py-2 rounded-lg shadow transition-all duration-200 hover:scale-105"
+            >
+              Kongres Genesis 2027
+            </Link>
             <button
               onClick={handleUclanjenje}
               className="bg-primary-500 hover:bg-primary-600 text-white font-semibold px-5 py-2 rounded-lg shadow transition-all duration-200 hover:scale-105"
@@ -89,7 +95,7 @@ const Navigation = () => {
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="text-gray-700 hover:text-primary-600 focus:outline-none"
@@ -101,7 +107,7 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden pb-4">
+          <div className="lg:hidden pb-4">
             <div className="flex flex-col space-y-3">
               {navItems.map((item) =>
                 item.href.startsWith("#") ? (
@@ -123,6 +129,13 @@ const Navigation = () => {
                   </Link>
                 )
               )}
+              <Link
+                href="/kongres-genesis-2027"
+                onClick={() => setIsOpen(false)}
+                className="bg-secondary-500 text-gray-900 font-semibold px-4 py-3 rounded-lg shadow block"
+              >
+                Kongres Genesis 2027
+              </Link>
               <button
                 onClick={handleUclanjenje}
                 className="bg-primary-500 hover:bg-primary-600 text-white font-semibold px-4 py-3 rounded-lg shadow transition-all duration-200 text-left"

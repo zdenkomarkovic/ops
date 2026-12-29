@@ -7,26 +7,26 @@ const MissionIntro = () => {
       id="mission-intro"
       className="section-padding bg-gradient-to-b from-white to-secondary-50"
     >
-      <div className="container-custom max-w-5xl">
+      <div className="container-custom max-w-6xl px-4">
         {/* Title */}
-        <h2 className="text-4xl md:text-5xl font-bold text-center text-secondary-500 mb-8">
+        <h2 className="text-4xl md:text-5xl font-bold text-secondary-500 home-title mb-8">
           {content.missionIntro.title}
         </h2>
 
         {/* Intro */}
-        <p className="text-lg md:text-xl text-gray-700 text-center mb-6 md:mb-12 leading-tight md:leading-relaxed">
+        <p className="text-lg md:text-xl text-gray-700 mb-6 md:mb-12 leading-tight md:leading-relaxed">
           {content.missionIntro.intro}
         </p>
 
         {/* Key Message - Highlighted */}
-        <div className="bg-secondary-500 text-white p-4 md:p-12 rounded-2xl shadow-2xl mb-6 md:mb-12 text-center">
+        <div className="bg-secondary-500 text-white p-4 md:p-12 rounded-2xl mb-6 md:mb-12 text-center">
           <p className="text-xl md:text-3xl lg:text-4xl font-bold md:mb-2 italic">
             "{content.missionIntro.keyMessage}"
           </p>
         </div>
 
         {/* Philosophy */}
-        <div className="bg-white p-4 md:p-10 rounded-xl shadow-lg md:mb-8">
+        <div className="bg-white p-4 md:p-10 rounded-2xl border border-gray-100 shadow-sm md:mb-8">
           <p className="text-lg md:text-xl text-gray-700  leading-tight md:leading-relaxed mb-4 md:mb-8">
             {content.missionIntro.philosophy}
           </p>
@@ -48,9 +48,9 @@ const MissionIntro = () => {
             ))}
           </ul>
 
-          <div className="text-center mt-8">
+          <div className="mt-8">
             <Link href="/kontakt">
-              <button className="bg-secondary-500 hover:bg-secondary-500/80 text-white font-semibold px-8 py-4 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+              <button className="bg-secondary-500 hover:bg-secondary-500/80 text-white font-semibold px-8 py-4 rounded-xl transition-colors">
                 Roditelji imate pitanje? Pišite nam
               </button>
             </Link>

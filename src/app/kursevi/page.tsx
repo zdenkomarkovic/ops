@@ -86,12 +86,7 @@ export default async function KurseviPage() {
         <div className="text-center mb-12">
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
             Kursevi i edukacije
-          </h1>
-          <p className="text-gray-500 text-lg max-w-2xl mx-auto">
-            Nadolazeći kursevi iz oblasti ranog razvoja, fizioterapije i
-            psihomotornog razvoja.
-          </p>
-        </div>
+          </h1>        </div>
 
         {kursevi.length === 0 ? (
           <div className="text-center py-20 text-gray-400">
