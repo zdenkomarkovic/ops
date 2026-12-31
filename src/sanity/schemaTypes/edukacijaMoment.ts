@@ -1,4 +1,5 @@
 import { defineField, defineType, defineArrayMember } from "sanity";
+import ViseSlika from "../components/ViseSlika";
 
 export default defineType({
   name: "edukacijaMoment",
@@ -30,6 +31,7 @@ export default defineType({
       name: "mediji",
       title: "Mediji (slike i video snimci)",
       type: "array",
+      components: { input: ViseSlika },
       of: [
         defineArrayMember({
           type: "object",
