@@ -30,7 +30,7 @@ const Naslov = ({ children }: { children: React.ReactNode }) => (
 );
 
 const Footer = () => {
-  const { email, phone, address, social } = content.contact;
+  const { emails, phone, address, social } = content.contact;
 
   return (
     <footer className="bg-gray-900 text-white">
@@ -94,15 +94,17 @@ const Footer = () => {
           <div>
             <Naslov>Kontakt</Naslov>
             <ul className="space-y-3 text-sm text-gray-300">
-              <li className="flex items-center gap-3">
-                <FaEnvelope className="shrink-0 text-primary-400" />
-                <a
-                  href={`mailto:${email}`}
-                  className="hover:text-primary-400 transition-colors break-all"
-                >
-                  {email}
-                </a>
-              </li>
+              {emails.map((email) => (
+                <li key={email} className="flex items-center gap-3">
+                  <FaEnvelope className="shrink-0 text-primary-400" />
+                  <a
+                    href={`mailto:${email}`}
+                    className="hover:text-primary-400 transition-colors break-all"
+                  >
+                    {email}
+                  </a>
+                </li>
+              ))}
               <li className="flex items-center gap-3">
                 <FaPhone className="shrink-0 text-primary-400" />
                 <a

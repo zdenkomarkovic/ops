@@ -9,11 +9,16 @@ import {
 import ContactForm from "./ContactForm";
 
 const Contact = () => {
-  const { email, phone, address, social } = content.contact;
+  const { emails, phone, address, social } = content.contact;
   const podaci = [
-    { Icon: FaEnvelope, naziv: "Email", vrednost: email, href: `mailto:${email}` },
+    ...emails.map((email) => ({
+      Icon: FaEnvelope,
+      naziv: "Email",
+      vrednost: email,
+      href: `mailto:${email}`,
+    })),
     { Icon: FaPhone, naziv: "Telefon", vrednost: phone, href: `tel:${phone}` },
-    { Icon: FaMapMarkerAlt, naziv: "Lokacija", vrednost: address },
+    { Icon: FaMapMarkerAlt, naziv: "Lokacija", vrednost: address, href: undefined },
   ];
 
   return (
@@ -39,7 +44,7 @@ const Contact = () => {
 
             <ul className="space-y-6 flex-1">
               {podaci.map(({ Icon, naziv, vrednost, href }) => (
-                <li key={naziv} className="flex items-center gap-4">
+                <li key={vrednost} className="flex items-center gap-4">
                   <span className="shrink-0 w-12 h-12 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center">
                     <Icon size={20} />
                   </span>

@@ -56,9 +56,12 @@ const ParentServices = () => {
         <div className="bg-beige-100 rounded-2xl p-5 md:p-6 flex flex-col md:flex-row md:items-center justify-between gap-5">
           <ul className="text-gray-700 space-y-2">
             <li>
-              <strong>Termini:</strong> ponedeljkom u 14h, 4 susreta mesečno (i
-              5. čas poslednje nedelje), trajanje 1–1,5h u zavisnosti od potrebe
-              grupe.
+              <strong>Termini:</strong> za tačno vreme kliknite na
+              dugme „Prijavi se“.
+            </li>
+            <li>
+              4 susreta mesečno, trajanje 1–1,5h u zavisnosti od potrebe grupe.
+              Dodajemo i 5. čas poslednje nedelje.
             </li>
             <li>
               <strong>Popust 20% (4800 din):</strong> za mame koje vežbaju sa

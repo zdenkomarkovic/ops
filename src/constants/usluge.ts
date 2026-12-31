@@ -3,7 +3,7 @@ export const usluge = [
     naziv: "Škola motornog razvoja 2027",
     kratko:
       "Podrška prirodnom razvoju bebe kroz igru, pokret i pravilan handling.",
-    info: ["Ponedeljkom u 14h", "Cena: 6000 din"],
+    info: ["Cena: 6000 din"],
     dugme: "Prijavi se",
     href: "https://docs.google.com/forms/d/e/1FAIpQLSf4pWYWQpSVQA4hGz5sS2XpbKvdrETckJCAzc0go4fakpHRyA/viewform",
   },

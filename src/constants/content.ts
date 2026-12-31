@@ -215,7 +215,7 @@ export const content = {
     title: "Kontakt",
     description:
       "Želite da saznate više o našem radu ili imate pitanja? Slobodno nas kontaktirajte.",
-    email: "vezbezabebe@gmail.com",
+    emails: ["vezbezabebe@gmail.com", "kontakt@udruzenjeops.rs"],
     phone: "+381603011147",
     address: "Beograd, Srbija",
     social: {

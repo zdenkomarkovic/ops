@@ -4,6 +4,7 @@ import { content } from "@/constants/content";
 type Clan = {
   id?: string;
   ime: string;
+  funkcija?: string; // funkcija u udruženju
   zvanje: string;
   slika: string;
   uvod: string[];
@@ -43,6 +44,7 @@ const tim: Clan[] = [
   },
   {
     ime: "Dr Marija Bogićević",
+    funkcija: "Predsednica naučnog odbora",
     zvanje: "Specijalista fizikalne medicine i rehabilitacije",
     slika: "/images/tim/marija-bogicevic.jpg",
     uvod: [
@@ -88,8 +90,9 @@ const tim: Clan[] = [
   },
   {
     ime: "Hranislava Jovanović",
+    funkcija: "Potpredsednica udruženja",
     zvanje: "Master strukovni fizioterapeut, manuelni terapeut i kineziterapeut",
-    slika: "/images/tim/hranislava-jovanovic.avif",
+    slika: "/images/tim/hranislava-jovanovic.jpg",
     uvod: [
       "Hranislava Jovanović je master strukovni fizioterapeut, manuelni terapeut i kineziterapeut, suosnivač, suvlasnik i glavni terapeut Ambulante Sinergija u Beogradu, osnovane 2014. godine.",
     ],
@@ -131,12 +134,16 @@ const Team = () => {
                 alt={clan.ime}
                 width={224}
                 height={224}
-                unoptimized={clan.slika.endsWith(".avif")}
                 className="w-56 h-56 rounded-full object-cover mx-auto mb-6"
               />
               <h3 className="text-2xl font-bold text-gray-900 mb-1">
                 {clan.ime}
               </h3>
+              {clan.funkcija && (
+                <p className="inline-block rounded-full bg-primary-50 text-primary-700 text-sm font-bold px-3 py-1 mb-2">
+                  {clan.funkcija}
+                </p>
+              )}
               <p className="text-primary-700 font-semibold mb-4">
                 {clan.zvanje}
               </p>

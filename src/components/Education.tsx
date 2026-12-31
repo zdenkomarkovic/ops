@@ -44,12 +44,13 @@ const Education = () => {
         </div>
 
         {/* Image */}
-        <div className="rounded-2xl overflow-hidden shadow-sm">
+        <div className="max-w-2xl mx-auto rounded-2xl overflow-hidden shadow-sm">
           <Image
-            src="/images/5.webp"
+            src="/images/pocetna/edukacija.webp"
             alt="Edukacija i razvoj"
             width={1200}
-            height={600}
+            height={1200}
+            sizes="(max-width: 704px) 100vw, 672px"
             className="w-full h-auto object-cover"
           />
         </div>
